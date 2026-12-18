@@ -1,0 +1,350 @@
+{
+  "ranAt": "2026-06-30T06:42:28.682Z",
+  "ethUsd": 1590.28,
+  "networks": [
+    {
+      "network": "sepolia",
+      "label": "Ethereum Sepolia (L1)",
+      "addresses": {
+        "gov": "0xC5714bc15E5a45fB73d72aC4e0774364c5cd9954",
+        "mb": "0xb6216d0d6FCc97d7CC7Aae797262E1AA339013E2",
+        "sct": "0x91614bFbeC6AD05e37b6c0Dd9d5abadc82e9c2aa"
+      },
+      "gasPriceWei": "4186761080",
+      "gasPriceGwei": 4.18676108,
+      "preflight": {
+        "Manufacturer": {
+          "address": "0x4dEE81d53d984F6B1F3d6Ca9c4F2023E825E939F",
+          "whitelisted": true,
+          "roles": [
+            "Manufacturer"
+          ]
+        },
+        "Distributor": {
+          "address": "0xD528413aa036E01b86D416c38887E2F68889cF64",
+          "whitelisted": true,
+          "roles": [
+            "Distributor"
+          ]
+        },
+        "Retailer": {
+          "address": "0x3Ef9b20cb9aaA19191b40Eac70903c93A5728E75",
+          "whitelisted": true,
+          "roles": [
+            "Retailer"
+          ]
+        },
+        "Government": {
+          "address": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+          "whitelisted": false,
+          "roles": []
+        }
+      },
+      "drugId": "BENCH-OP-SEPOLIA-1782801676712",
+      "records": [
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "registerDrug (Manufacturer scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 189023,
+          "latencyMs": 12946,
+          "txHash": "0x7551357721b3da3f2f5d280bb8e06c465d43ead8121aee4dffc4fe15e08f5f5e",
+          "blockNumber": 11170931,
+          "effGasPriceWei": "4139005174"
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "distributeDrug (Distributor scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 154771,
+          "latencyMs": 8846,
+          "txHash": "0xad660916fec5c5ccae02574a652fec82e59944abc7c6eeb8beb41304dbf2586c",
+          "blockNumber": 11170932,
+          "effGasPriceWei": "4126782335"
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "retailDrug (Retailer scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 154813,
+          "latencyMs": 12948,
+          "txHash": "0xa506a45790620881d593c7cb61082be0d7e3272bfcccecb8c9559b36040a2322",
+          "blockNumber": 11170933,
+          "effGasPriceWei": "4169079030"
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "consumeDrug (Relayer records consume)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 147727,
+          "latencyMs": 12958,
+          "txHash": "0xef92bfa594464aede0b23308a12a50cd76c6c5542318f4a2cc6b2b56dd04c8a5",
+          "blockNumber": 11170934,
+          "effGasPriceWei": "4175268679"
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "proposeRegisterEntity (consortium propose)",
+          "kind": "estimate",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 295635,
+          "latencyMs": null,
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "voteOnProposal (consortium vote)",
+          "kind": "estimate",
+          "status": "skipped",
+          "reason": "BENCH_PROPOSAL_ID not set (provide a pending proposalId to estimate vote gas)",
+          "gasUsed": null,
+          "latencyMs": null,
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "getBatch (public QR authenticity read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": "read against fresh id (empty result; latency still valid)",
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 72,
+            "max": 88,
+            "avg": 80.8,
+            "median": 84,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "getDrugStatus (public QR status read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 71,
+            "max": 87,
+            "avg": 78,
+            "median": 79.5,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "sepolia",
+          "label": "Ethereum Sepolia (L1)",
+          "operation": "getDrugHistory (public QR timeline read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 77,
+            "max": 634,
+            "avg": 138.9,
+            "median": 85,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        }
+      ]
+    },
+    {
+      "network": "arbitrum",
+      "label": "Arbitrum Sepolia (L2)",
+      "addresses": {
+        "gov": "0xD72A7A156515A5082d8Bc56B05C33Cd2EDaebD7d",
+        "mb": "0x457e47f431EBDa9EfB28F2f05a439CFd01B90Fb1",
+        "sct": "0xe805DaD6c993179E0D5605c2c8B90083Bcb390fD"
+      },
+      "gasPriceWei": "20022000",
+      "gasPriceGwei": 0.020022,
+      "preflight": {
+        "Manufacturer": {
+          "address": "0x4dEE81d53d984F6B1F3d6Ca9c4F2023E825E939F",
+          "whitelisted": true,
+          "roles": [
+            "Manufacturer"
+          ]
+        },
+        "Distributor": {
+          "address": "0xD528413aa036E01b86D416c38887E2F68889cF64",
+          "whitelisted": true,
+          "roles": [
+            "Distributor"
+          ]
+        },
+        "Retailer": {
+          "address": "0x3Ef9b20cb9aaA19191b40Eac70903c93A5728E75",
+          "whitelisted": true,
+          "roles": [
+            "Retailer"
+          ]
+        },
+        "Government": {
+          "address": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+          "whitelisted": false,
+          "roles": []
+        }
+      },
+      "drugId": "BENCH-OP-ARBITRUM-1782801731942",
+      "records": [
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "registerDrug (Manufacturer scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 244674,
+          "latencyMs": 2249,
+          "txHash": "0xedbb04a75740e5802ecf682b832d1636705fd5e50aa8dfb4b233043f54b855b6",
+          "blockNumber": 282577295,
+          "effGasPriceWei": "20000000"
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "distributeDrug (Distributor scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 213501,
+          "latencyMs": 2267,
+          "txHash": "0xbc994446cf85260626e59249d7c31fd18990f4c2e5212cf410eab7c280c45254",
+          "blockNumber": 282577304,
+          "effGasPriceWei": "20020000"
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "retailDrug (Retailer scan)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 212235,
+          "latencyMs": 2232,
+          "txHash": "0xe25816ce9682ef257cae5c59692cb0deffd8ff84d289d4ee69038b53e5b4de91",
+          "blockNumber": 282577313,
+          "effGasPriceWei": "20112000"
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "consumeDrug (Relayer records consume)",
+          "kind": "write",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 204322,
+          "latencyMs": 2045,
+          "txHash": "0x420f639477eb18c3db4bfcc4b79497ecea12f609ae8d88ee9bb139d5b2652471",
+          "blockNumber": 282577321,
+          "effGasPriceWei": "20036000"
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "proposeRegisterEntity (consortium propose)",
+          "kind": "estimate",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 372225,
+          "latencyMs": null,
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "voteOnProposal (consortium vote)",
+          "kind": "estimate",
+          "status": "skipped",
+          "reason": "BENCH_PROPOSAL_ID not set (provide a pending proposalId to estimate vote gas)",
+          "gasUsed": null,
+          "latencyMs": null,
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "getBatch (public QR authenticity read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": "read against fresh id (empty result; latency still valid)",
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 232,
+            "max": 822,
+            "avg": 295.5,
+            "median": 238,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "getDrugStatus (public QR status read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 231,
+            "max": 242,
+            "avg": 234.7,
+            "median": 233,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        },
+        {
+          "network": "arbitrum",
+          "label": "Arbitrum Sepolia (L2)",
+          "operation": "getDrugHistory (public QR timeline read)",
+          "kind": "read",
+          "status": "ok",
+          "reason": null,
+          "gasUsed": null,
+          "latencyMs": {
+            "min": 227,
+            "max": 251,
+            "avg": 236.2,
+            "median": 237,
+            "samples": 10
+          },
+          "txHash": null,
+          "blockNumber": null
+        }
+      ]
+    }
+  ]
+}

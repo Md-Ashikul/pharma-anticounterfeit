@@ -43,7 +43,7 @@ const networkLabel = isArbitrum ? "ARBITRUM SEPOLIA (L2)" : "ETHEREUM SEPOLIA (L
 const CONFIG = {
   batchId:    "COMP-ARB-B3", 
   drugName:   "Paracetamol 500mg",
-  stripCount: 10,
+  stripCount: 50,
   expiryDate: "2027-12-31",
   appBaseUrl: process.env.APP_BASE_URL,
   outputDir:  path.join(__dirname, "../output", targetArg, "COMP-ARB-B3"),
