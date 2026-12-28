@@ -1,36 +1,36 @@
 {
   "sepolia": {
-    "GovernmentRegistry": "0xC5714bc15E5a45fB73d72aC4e0774364c5cd9954",
-    "ManufacturerBatch": "0xb6216d0d6FCc97d7CC7Aae797262E1AA339013E2",
-    "SupplyChainTracker": "0x91614bFbeC6AD05e37b6c0Dd9d5abadc82e9c2aa",
+    "GovernmentRegistry": "0x8D2493475775DDd87F9FE94c0a81f4b7D8CD538F",
+    "ManufacturerBatch": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+    "SupplyChainTracker": "0xA31d4E24B7C9595c46485981eC4b5c8465c216a0",
     "chainId": 11155111,
-    "deployer": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+    "deployer": "0x63b753412d5Ff840a5571EC80460242D41a538D1",
     "governance": {
       "regulators": [
-        "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
-        "0xF4A4b36D818804720b3443438eBdA1aB01AfF22e",
-        "0xAcb9bf874Cc3eA2a67cb94a60575192CEfeF831b"
+        "0x63b753412d5Ff840a5571EC80460242D41a538D1",
+        "0x2Fa265ae9c38365971F631DF6c249253dDE93AD9",
+        "0xE4502c3784f1C6A410eb5Db6881B92351d9F7CcD"
       ],
       "threshold": 2,
       "initialized": true
     },
-    "deployedAt": "2026-06-22T08:13:36.743Z"
+    "deployedAt": "2026-12-25T23:41:36.147Z"
   },
   "arbitrumSepolia": {
-    "GovernmentRegistry": "0xD72A7A156515A5082d8Bc56B05C33Cd2EDaebD7d",
-    "ManufacturerBatch": "0x457e47f431EBDa9EfB28F2f05a439CFd01B90Fb1",
-    "SupplyChainTracker": "0xe805DaD6c993179E0D5605c2c8B90083Bcb390fD",
+    "GovernmentRegistry": "0x8D2493475775DDd87F9FE94c0a81f4b7D8CD538F",
+    "ManufacturerBatch": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+    "SupplyChainTracker": "0xA31d4E24B7C9595c46485981eC4b5c8465c216a0",
     "chainId": 421614,
-    "deployer": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+    "deployer": "0x63b753412d5Ff840a5571EC80460242D41a538D1",
     "governance": {
       "regulators": [
-        "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
-        "0xF4A4b36D818804720b3443438eBdA1aB01AfF22e",
-        "0xAcb9bf874Cc3eA2a67cb94a60575192CEfeF831b"
+        "0x63b753412d5Ff840a5571EC80460242D41a538D1",
+        "0x2Fa265ae9c38365971F631DF6c249253dDE93AD9",
+        "0xE4502c3784f1C6A410eb5Db6881B92351d9F7CcD"
       ],
       "threshold": 2,
       "initialized": true
     },
-    "deployedAt": "2026-06-22T08:13:13.646Z"
+    "deployedAt": "2026-12-26T00:47:45.612Z"
   }
 }

@@ -1,15 +1,15 @@
 require("dotenv").config();
 
-const { ethers }              = require("ethers");
-const { MerkleTree }          = require("merkletreejs");
-const NodeCache               = require("node-cache"); // <-- INJECTED CACHE
+const { ethers } = require("ethers");
+const { MerkleTree } = require("merkletreejs");
+const NodeCache = require("node-cache"); // <-- INJECTED CACHE
 const { getManufacturerBatch, getGovSigner } = require("../config/contracts");
-const { appendLog }           = require("../db/consumptionLog");
+const { appendLog } = require("../db/consumptionLog");
 const { detectAndLogAnomaly } = require("./anomalyService");
-const { consumeDrug }         = require("./supplyChainService");
+const { consumeDrug } = require("./supplyChainService");
 
 // <-- INJECTED CACHE INITIALIZATION
-const ipfsCache = new NodeCache({ stdTTL: 86400, checkperiod: 1200 }); 
+const ipfsCache = new NodeCache({ stdTTL: 86400, checkperiod: 1200 });
 
 async function fetchJSON(url) {
   const { default: fetch } = await import("node-fetch");
@@ -39,8 +39,8 @@ async function verifyStrip({
   ipAddress,
 }) {
   const contract = getManufacturerBatch(getGovSigner());
-  const metrics  = {};
-  const t0       = Date.now();
+  const metrics = {};
+  const t0 = Date.now();
 
   // ── Step 1: Compute leaf hash ─────────────────────────────────────────────
   const t1_start = Date.now();
@@ -69,7 +69,7 @@ async function verifyStrip({
   }
 
   console.log("DEBUG batch.merkleRoot:", batch.merkleRoot);
-  console.log("DEBUG batch.ipfsCID:",   batch.ipfsCID);
+  console.log("DEBUG batch.ipfsCID:", batch.ipfsCID);
 
   // ── Step 3: Download Merkle tree from IPFS ────────────────────────────────
   const t3_start = Date.now();
@@ -81,10 +81,11 @@ async function verifyStrip({
     cacheStatus = "HIT";
   } else {
     console.log(`[CACHE MISS] Fetching Merkle tree from IPFS Gateway...`);
-    const ipfsUrl  = `${process.env.PINATA_GATEWAY}/${batch.ipfsCID}`;
+    const ipfsUrl = `${process.env.PINATA_GATEWAY}/${batch.ipfsCID}` +
+      (process.env.PINATA_GATEWAY_TOKEN ? `?pinataGatewayToken=${process.env.PINATA_GATEWAY_TOKEN}` : "");
     try {
       merkleTree = await fetchJSON(ipfsUrl);
-      ipfsCache.set(batch.ipfsCID, merkleTree); 
+      ipfsCache.set(batch.ipfsCID, merkleTree);
     } catch (err) {
       throw new Error(`Failed to fetch Merkle tree from IPFS: ${err.message}`);
     }
@@ -112,15 +113,15 @@ async function verifyStrip({
   console.log("DEBUG leafHash matches leafEntry:", leafHash === leafEntry.leaf);
 
   // ── Step 5: Rebuild Merkle tree and generate proof ────────────────────────
-  const leaves     = merkleTree.leaves.map((l) =>
+  const leaves = merkleTree.leaves.map((l) =>
     Buffer.from(l.leaf.slice(2), "hex")
   );
-  const tree       = new MerkleTree(leaves, keccak256Buffer, {
-    sortPairs:  true,
+  const tree = new MerkleTree(leaves, keccak256Buffer, {
+    sortPairs: true,
     hashLeaves: false,
   });
   const targetLeaf = Buffer.from(leafEntry.leaf.slice(2), "hex");
-  const hexProof   = tree.getHexProof(targetLeaf);
+  const hexProof = tree.getHexProof(targetLeaf);
 
   console.log("DEBUG proof length:", hexProof.length);
   console.log("DEBUG proof:", hexProof);
@@ -128,19 +129,19 @@ async function verifyStrip({
   console.log("DEBUG tree root:", tree.getHexRoot());
 
   // ── Step 6: Call verifyAndBurn on-chain ───────────────────────────────────
-  let txHash  = null;
+  let txHash = null;
   let expired = false;
 
   try {
     const t6_start = Date.now();
-    const tx       = await contract.verifyAndBurn(batchId, hexProof, leafHash);
-    const receipt  = await tx.wait();
-    txHash  = receipt.hash;
+    const tx = await contract.verifyAndBurn(batchId, hexProof, leafHash);
+    const receipt = await tx.wait();
+    txHash = receipt.hash;
     metrics.blockchainVerification_ms = Date.now() - t6_start;
-    metrics.verifyAndBurn_gasUsed     = receipt.gasUsed.toString();
-    metrics.totalVerification_ms      = Date.now() - t0;
+    metrics.verifyAndBurn_gasUsed = receipt.gasUsed.toString();
+    metrics.totalVerification_ms = Date.now() - t0;
 
-    const now        = Math.floor(Date.now() / 1000);
+    const now = Math.floor(Date.now() / 1000);
     const expiryTime = Number(batch.expiryDate);
     expired = now > expiryTime;
 
@@ -152,7 +153,7 @@ async function verifyStrip({
     console.log("║         VERIFICATION LATENCY METRICS                 ║");
     console.log("╠══════════════════════════════════════════════════════╣");
     console.log(`║  QR Decode & Local Hash Computation : ${String(metrics.localHashComputation_ms + " ms").padEnd(14)}║`);
-    console.log(`║  IPFS Retrieval [${metrics.cacheStatus.padEnd(4)}]              : ${String(metrics.ipfsRetrieval_ms + " ms").padEnd(14)}║`); 
+    console.log(`║  IPFS Retrieval [${metrics.cacheStatus.padEnd(4)}]              : ${String(metrics.ipfsRetrieval_ms + " ms").padEnd(14)}║`);
     console.log(`║  Blockchain Verification + Burn     : ${String(metrics.blockchainVerification_ms + " ms").padEnd(14)}║`);
     console.log(`║  Total End-to-End Latency           : ${String(metrics.totalVerification_ms + " ms").padEnd(14)}║`);
     console.log("╠══════════════════════════════════════════════════════╣");
