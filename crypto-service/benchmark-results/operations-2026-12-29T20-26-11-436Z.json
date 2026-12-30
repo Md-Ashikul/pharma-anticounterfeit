@@ -1,46 +1,46 @@
 {
-  "ranAt": "2026-06-30T07:01:50.870Z",
-  "ethUsd": 1591.34,
+  "ranAt": "2026-12-29T20:26:11.437Z",
+  "ethUsd": 1532.11,
   "networks": [
     {
       "network": "sepolia",
       "label": "Ethereum Sepolia (L1)",
       "addresses": {
-        "gov": "0xC5714bc15E5a45fB73d72aC4e0774364c5cd9954",
-        "mb": "0xb6216d0d6FCc97d7CC7Aae797262E1AA339013E2",
-        "sct": "0x91614bFbeC6AD05e37b6c0Dd9d5abadc82e9c2aa"
+        "gov": "0x8D2493475775DDd87F9FE94c0a81f4b7D8CD538F",
+        "mb": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+        "sct": "0xA31d4E24B7C9595c46485981eC4b5c8465c216a0"
       },
-      "gasPriceWei": "2615453246",
-      "gasPriceGwei": 2.615453246,
+      "gasPriceWei": "1007723",
+      "gasPriceGwei": 0.001007723,
       "preflight": {
         "Manufacturer": {
-          "address": "0x4dEE81d53d984F6B1F3d6Ca9c4F2023E825E939F",
+          "address": "0x95FF69381a417F14ae7070FA74bF521106002b74",
           "whitelisted": true,
           "roles": [
             "Manufacturer"
           ]
         },
         "Distributor": {
-          "address": "0xD528413aa036E01b86D416c38887E2F68889cF64",
+          "address": "0x98810a6e6a49C28cf2e5Ce26454d81806006201A",
           "whitelisted": true,
           "roles": [
             "Distributor"
           ]
         },
         "Retailer": {
-          "address": "0x3Ef9b20cb9aaA19191b40Eac70903c93A5728E75",
+          "address": "0xf0CC9483F075abA659fB89d8a9F931C49dd42648",
           "whitelisted": true,
           "roles": [
             "Retailer"
           ]
         },
         "Government": {
-          "address": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+          "address": "0x63b753412d5Ff840a5571EC80460242D41a538D1",
           "whitelisted": false,
           "roles": []
         }
       },
-      "drugId": "BENCH-OP-SEPOLIA-1782802844132",
+      "drugId": "BENCH-OP-SEPOLIA-1798575840731",
       "records": [
         {
           "network": "sepolia",
@@ -49,11 +49,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 189023,
-          "latencyMs": 8821,
-          "txHash": "0x64a825695b5e3b6b843c57f46b472a5d7e9933cad3546844715e5367fdceacc6",
-          "blockNumber": 11171027,
-          "effGasPriceWei": "2605703384"
+          "gasUsed": 799463,
+          "latencyMs": 13946,
+          "txHash": "0x095417d815af2f19997ef09515ac01bd037e22d49dc1b57b34c64f1fba46d831",
+          "blockNumber": 12438714,
+          "effGasPriceWei": "984133"
         },
         {
           "network": "sepolia",
@@ -62,11 +62,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 154771,
-          "latencyMs": 8872,
-          "txHash": "0x0790a5bbab1e1d3bc3f2806ed89cb9b88c09f34230b1686ce11d1d4658d65cdb",
-          "blockNumber": 11171028,
-          "effGasPriceWei": "2582890882"
+          "gasUsed": 603571,
+          "latencyMs": 13713,
+          "txHash": "0x8c8eb52389f479b54a924b679337d0acfc87996df1c8a8b4b63af8ab304b7ccd",
+          "blockNumber": 12438715,
+          "effGasPriceWei": "1000476"
         },
         {
           "network": "sepolia",
@@ -75,11 +75,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 154813,
-          "latencyMs": 12839,
-          "txHash": "0x3b662f66785e2e9919b28073b4b38e91fa46e6797d6de94a6550cfac57f14204",
-          "blockNumber": 11171029,
-          "effGasPriceWei": "2577397759"
+          "gasUsed": 603613,
+          "latencyMs": 9501,
+          "txHash": "0x028034d9e28057a867145eb13e9b58bf7401a1c741e7e072f413eee966a4bd05",
+          "blockNumber": 12438716,
+          "effGasPriceWei": "958753"
         },
         {
           "network": "sepolia",
@@ -88,11 +88,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 147727,
-          "latencyMs": 12862,
-          "txHash": "0x90252eddb3c426d2cb7495cce27be0115029174de37d2b7e05e35542bdb6ec36",
-          "blockNumber": 11171030,
-          "effGasPriceWei": "2590873049"
+          "gasUsed": 596127,
+          "latencyMs": 44224,
+          "txHash": "0x201962c75e7b76a9156859ae6372b5118323969a96dee5b29bc7c2a6c8ec3b6a",
+          "blockNumber": 12438717,
+          "effGasPriceWei": "945714"
         },
         {
           "network": "sepolia",
@@ -101,7 +101,7 @@
           "kind": "estimate",
           "status": "ok",
           "reason": null,
-          "gasUsed": 295635,
+          "gasUsed": 1272031,
           "latencyMs": null,
           "txHash": null,
           "blockNumber": null
@@ -111,9 +111,9 @@
           "label": "Ethereum Sepolia (L1)",
           "operation": "voteOnProposal (consortium vote)",
           "kind": "estimate",
-          "status": "skipped",
-          "reason": "BENCH_PROPOSAL_ID not set (provide a pending proposalId to estimate vote gas)",
-          "gasUsed": null,
+          "status": "ok",
+          "reason": null,
+          "gasUsed": 47621,
           "latencyMs": null,
           "txHash": null,
           "blockNumber": null
@@ -127,11 +127,11 @@
           "reason": "read against fresh id (empty result; latency still valid)",
           "gasUsed": null,
           "latencyMs": {
-            "min": 66,
-            "max": 85,
-            "avg": 76.9,
-            "median": 77.5,
-            "samples": 10
+            "min": 191,
+            "max": 371,
+            "avg": 226.35,
+            "median": 197,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null
@@ -145,11 +145,11 @@
           "reason": null,
           "gasUsed": null,
           "latencyMs": {
-            "min": 69,
-            "max": 86,
-            "avg": 78.1,
-            "median": 78,
-            "samples": 10
+            "min": 188,
+            "max": 507,
+            "avg": 237.4,
+            "median": 197,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null
@@ -163,11 +163,11 @@
           "reason": null,
           "gasUsed": null,
           "latencyMs": {
-            "min": 66,
-            "max": 87,
-            "avg": 77.1,
-            "median": 77,
-            "samples": 10
+            "min": 186,
+            "max": 477,
+            "avg": 229.7,
+            "median": 200,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null
@@ -178,41 +178,41 @@
       "network": "arbitrum",
       "label": "Arbitrum Sepolia (L2)",
       "addresses": {
-        "gov": "0xD72A7A156515A5082d8Bc56B05C33Cd2EDaebD7d",
-        "mb": "0x457e47f431EBDa9EfB28F2f05a439CFd01B90Fb1",
-        "sct": "0xe805DaD6c993179E0D5605c2c8B90083Bcb390fD"
+        "gov": "0x8D2493475775DDd87F9FE94c0a81f4b7D8CD538F",
+        "mb": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+        "sct": "0xA31d4E24B7C9595c46485981eC4b5c8465c216a0"
       },
-      "gasPriceWei": "20074000",
-      "gasPriceGwei": 0.020074,
+      "gasPriceWei": "20120000",
+      "gasPriceGwei": 0.02012,
       "preflight": {
         "Manufacturer": {
-          "address": "0x4dEE81d53d984F6B1F3d6Ca9c4F2023E825E939F",
+          "address": "0x95FF69381a417F14ae7070FA74bF521106002b74",
           "whitelisted": true,
           "roles": [
             "Manufacturer"
           ]
         },
         "Distributor": {
-          "address": "0xD528413aa036E01b86D416c38887E2F68889cF64",
+          "address": "0x98810a6e6a49C28cf2e5Ce26454d81806006201A",
           "whitelisted": true,
           "roles": [
             "Distributor"
           ]
         },
         "Retailer": {
-          "address": "0x3Ef9b20cb9aaA19191b40Eac70903c93A5728E75",
+          "address": "0xf0CC9483F075abA659fB89d8a9F931C49dd42648",
           "whitelisted": true,
           "roles": [
             "Retailer"
           ]
         },
         "Government": {
-          "address": "0x60A05eb194b85eED4233f879af3F98d2d064f9a8",
+          "address": "0x63b753412d5Ff840a5571EC80460242D41a538D1",
           "whitelisted": false,
           "roles": []
         }
       },
-      "drugId": "BENCH-OP-ARBITRUM-1782802894281",
+      "drugId": "BENCH-OP-ARBITRUM-1798575942633",
       "records": [
         {
           "network": "arbitrum",
@@ -221,11 +221,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 191563,
-          "latencyMs": 2190,
-          "txHash": "0x9a942b376d82d17b145690cf67b08d89022a90fae2d10eca265beb775e928849",
-          "blockNumber": 282581942,
-          "effGasPriceWei": "20048000"
+          "gasUsed": 189036,
+          "latencyMs": 2164,
+          "txHash": "0x2fd49bc72eb2ee28d61736af62e873c985f0d3d22d99bcbd163cfbd17c0bf33f",
+          "blockNumber": 342269686,
+          "effGasPriceWei": "20024000"
         },
         {
           "network": "arbitrum",
@@ -234,11 +234,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 157347,
-          "latencyMs": 1993,
-          "txHash": "0x796650b023260c4ddc34deb94d52932a0968eaf30b4b95def753dd99b9bc6579",
-          "blockNumber": 282581950,
-          "effGasPriceWei": "20056000"
+          "gasUsed": 154784,
+          "latencyMs": 2621,
+          "txHash": "0x8ca286d29b7e1581f00cf641796a28a3f17039d93db5c0addbe7611728ca090f",
+          "blockNumber": 342269696,
+          "effGasPriceWei": "20004000"
         },
         {
           "network": "arbitrum",
@@ -247,11 +247,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 157278,
-          "latencyMs": 2797,
-          "txHash": "0x6736c01e63ccab613fd1bb7910a601087684e06f1ce719b5517d8bc3cb176a39",
-          "blockNumber": 282581960,
-          "effGasPriceWei": "20126000"
+          "gasUsed": 154826,
+          "latencyMs": 2153,
+          "txHash": "0x939b6201f84922ba977220ca21afb9be3787bf4d7951edc1e56c1992617d6e4a",
+          "blockNumber": 342269703,
+          "effGasPriceWei": "20006000"
         },
         {
           "network": "arbitrum",
@@ -260,11 +260,11 @@
           "kind": "write",
           "status": "ok",
           "reason": null,
-          "gasUsed": 150243,
-          "latencyMs": 2219,
-          "txHash": "0xbbb174c3969328e59a58dac276a5591e84a8bea4d282986bec318173942e989b",
-          "blockNumber": 282581970,
-          "effGasPriceWei": "20020000"
+          "gasUsed": 147740,
+          "latencyMs": 2301,
+          "txHash": "0xed02d0587a2c866c86a9305a7afa944c3b65dba4dd11ddc426aa37e101a6a366",
+          "blockNumber": 342269711,
+          "effGasPriceWei": "20100000"
         },
         {
           "network": "arbitrum",
@@ -273,7 +273,7 @@
           "kind": "estimate",
           "status": "ok",
           "reason": null,
-          "gasUsed": 299059,
+          "gasUsed": 295636,
           "latencyMs": null,
           "txHash": null,
           "blockNumber": null
@@ -283,8 +283,8 @@
           "label": "Arbitrum Sepolia (L2)",
           "operation": "voteOnProposal (consortium vote)",
           "kind": "estimate",
-          "status": "skipped",
-          "reason": "BENCH_PROPOSAL_ID not set (provide a pending proposalId to estimate vote gas)",
+          "status": "error",
+          "reason": "execution reverted (unknown custom error)",
           "gasUsed": null,
           "latencyMs": null,
           "txHash": null,
@@ -299,11 +299,11 @@
           "reason": "read against fresh id (empty result; latency still valid)",
           "gasUsed": null,
           "latencyMs": {
-            "min": 225,
-            "max": 244,
-            "avg": 233.4,
-            "median": 233,
-            "samples": 10
+            "min": 241,
+            "max": 563,
+            "avg": 352.25,
+            "median": 276,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null
@@ -317,11 +317,11 @@
           "reason": null,
           "gasUsed": null,
           "latencyMs": {
-            "min": 224,
-            "max": 241,
-            "avg": 233.4,
-            "median": 233.5,
-            "samples": 10
+            "min": 245,
+            "max": 453,
+            "avg": 279.45,
+            "median": 255,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null
@@ -335,11 +335,11 @@
           "reason": null,
           "gasUsed": null,
           "latencyMs": {
-            "min": 224,
-            "max": 243,
-            "avg": 233.8,
-            "median": 232,
-            "samples": 10
+            "min": 245,
+            "max": 512,
+            "avg": 315.8,
+            "median": 257.5,
+            "samples": 20
           },
           "txHash": null,
           "blockNumber": null

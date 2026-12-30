@@ -192,7 +192,8 @@ async function benchmarkNetwork(key) {
 
   // ── Phase 2: IPFS retrieval (MISS = cold gateway fetch, HIT = in-memory) ──
   console.log(`\n[IPFS] Measuring cold gateway fetch (MISS) and warm cache (HIT)...`);
-  const ipfsUrl = `${PINATA_GATEWAY}/${seed.ipfsCID}`;
+  const ipfsUrl = `${PINATA_GATEWAY}/${seed.ipfsCID}` +
+  (process.env.PINATA_GATEWAY_TOKEN ? `?pinataGatewayToken=${process.env.PINATA_GATEWAY_TOKEN}` : "");
   const missStart = Date.now();
   const fetchedTree = await httpJSON(ipfsUrl);
   const ipfsMissMs = Date.now() - missStart;

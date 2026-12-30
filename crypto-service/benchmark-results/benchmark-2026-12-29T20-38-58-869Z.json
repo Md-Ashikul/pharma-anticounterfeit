@@ -1,0 +1,260 @@
+{
+  "ranAt": "2026-12-29T20:38:58.869Z",
+  "ethUsd": 1532.05,
+  "results": [
+    {
+      "network": "sepolia",
+      "label": "Ethereum Sepolia (L1)",
+      "contract": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+      "batchId": "BENCH-SEPOLIA-1798576520151",
+      "ipfsCID": "QmR3qVAV5AxBTA17HwmoLn3iw9vhnubKAnZErnvbpyPEsD",
+      "stripCount": 64,
+      "register": {
+        "gasUsed": "1146152",
+        "latencyMs": 7060,
+        "txHash": "0x4b93aed936f36f262844ebd790f26b113b2faf2949487a6bba912189e0be5ff5"
+      },
+      "latency": {
+        "localHashComputation_ms": {
+          "min": 0.1427,
+          "max": 0.3431,
+          "avg": 0.18503000000000003,
+          "median": 0.15035
+        },
+        "ipfsRetrieval_miss_ms": 1404,
+        "ipfsRetrieval_hit_ms": 0,
+        "verifyAndBurn_real_ms": {
+          "min": 6366,
+          "max": 34987,
+          "avg": 16377.2,
+          "median": 14692
+        }
+      },
+      "gas": {
+        "verifyAndBurn_estimate": {
+          "min": 145160,
+          "max": 145194,
+          "avg": 145180.2,
+          "median": 145184
+        },
+        "verifyAndBurn_real": {
+          "min": 143984,
+          "max": 144050,
+          "avg": 144017,
+          "median": 144013
+        },
+        "gasPriceWei": "396864",
+        "gasPriceGwei": 0.000396864
+      },
+      "realTxs": [
+        {
+          "leafIndex": 0,
+          "latencyMs": 6366,
+          "gasUsed": 144030,
+          "effectiveGasPriceWei": "479390",
+          "txHash": "0x4938befcd6b7d5b7a8341844e599f1aa21b6a5b0766fef65d0cb62c948df2a69",
+          "blockNumber": 12438764
+        },
+        {
+          "leafIndex": 1,
+          "latencyMs": 14445,
+          "gasUsed": 144040,
+          "effectiveGasPriceWei": "466127",
+          "txHash": "0xead478a13ecf8d9c4bb08c2c9fa63a3012e8e25a72ffc4c19875ec8c61731553",
+          "blockNumber": 12438765
+        },
+        {
+          "leafIndex": 2,
+          "latencyMs": 22949,
+          "gasUsed": 144018,
+          "effectiveGasPriceWei": "454007",
+          "txHash": "0x37a6521569a665d93b9d3c261b7d9cbc6ea186170bfdcffa022ee012a457627d",
+          "blockNumber": 12438766
+        },
+        {
+          "leafIndex": 3,
+          "latencyMs": 10469,
+          "gasUsed": 144008,
+          "effectiveGasPriceWei": "468411",
+          "txHash": "0xbf00cba8346a4d0eb42e07c41bf09b8fb949bf80964d7455bee9a0c38b380273",
+          "blockNumber": 12438767
+        },
+        {
+          "leafIndex": 4,
+          "latencyMs": 14939,
+          "gasUsed": 143994,
+          "effectiveGasPriceWei": "437465",
+          "txHash": "0x9a988f41764eadef5c838bf31f60a4b9fa1d618714ea01819081435b4f3ae89e",
+          "blockNumber": 12438768
+        },
+        {
+          "leafIndex": 5,
+          "latencyMs": 34987,
+          "gasUsed": 143984,
+          "effectiveGasPriceWei": "401618",
+          "txHash": "0x36b30891c80df2495a6ce7c6208ce7c1ccbdd78cb7f920fe18a440d7dafd826b",
+          "blockNumber": 12438770
+        },
+        {
+          "leafIndex": 6,
+          "latencyMs": 10456,
+          "gasUsed": 143998,
+          "effectiveGasPriceWei": "412904",
+          "txHash": "0x6fef2fd683a70d04dcfa507fdf89ebbc2c36a17a17b203343947d5e31bf80959",
+          "blockNumber": 12438771
+        },
+        {
+          "leafIndex": 7,
+          "latencyMs": 15030,
+          "gasUsed": 144008,
+          "effectiveGasPriceWei": "404174",
+          "txHash": "0x744fc75021b3e4ea2c8ec9e8d3b7fc289fa5895f5214100e3dce87f0979075b6",
+          "blockNumber": 12438772
+        },
+        {
+          "leafIndex": 8,
+          "latencyMs": 10802,
+          "gasUsed": 144050,
+          "effectiveGasPriceWei": "393920",
+          "txHash": "0xe5f08bb224c1f923a81a335954f554f52686aa39e6d016fce7e7b90a74f649d4",
+          "blockNumber": 12438773
+        },
+        {
+          "leafIndex": 9,
+          "latencyMs": 23329,
+          "gasUsed": 144040,
+          "effectiveGasPriceWei": "396864",
+          "txHash": "0x5d172e7df7c1618253d0b5c3c0d6672a23bcde065a2ff0d62a447cdb57369a41",
+          "blockNumber": 12438774
+        }
+      ]
+    },
+    {
+      "network": "arbitrum",
+      "label": "Arbitrum Sepolia (L2)",
+      "contract": "0x3C8e76cFFcdc1E06868F1c5054F9D34a2A63404d",
+      "batchId": "BENCH-ARBITRUM-1798576696429",
+      "ipfsCID": "QmQBX3NRmXykdAQa88AYxWnLL9A9EWHjm5oBFRcHDt9ifJ",
+      "stripCount": 64,
+      "register": {
+        "gasUsed": "264757",
+        "latencyMs": 3683,
+        "txHash": "0xf4cd018257b6fb5d35a18e3181c4dc614d2c150bf5d4b681a3d623a1612d2a49"
+      },
+      "latency": {
+        "localHashComputation_ms": {
+          "min": 0.1324,
+          "max": 0.1674,
+          "avg": 0.13886,
+          "median": 0.1349
+        },
+        "ipfsRetrieval_miss_ms": 924,
+        "ipfsRetrieval_hit_ms": 0,
+        "verifyAndBurn_real_ms": {
+          "min": 2722,
+          "max": 3469,
+          "avg": 3087.4,
+          "median": 3049
+        }
+      },
+      "gas": {
+        "verifyAndBurn_estimate": {
+          "min": 62846,
+          "max": 62880,
+          "avg": 62863.8,
+          "median": 62865
+        },
+        "verifyAndBurn_real": {
+          "min": 62018,
+          "max": 62060,
+          "avg": 62034.2,
+          "median": 62030
+        },
+        "gasPriceWei": "20068000",
+        "gasPriceGwei": 0.020068
+      },
+      "realTxs": [
+        {
+          "leafIndex": 0,
+          "latencyMs": 3418,
+          "gasUsed": 62020,
+          "effectiveGasPriceWei": "20614000",
+          "txHash": "0x0dfb1fdeffe19e3d77d7d62b1e6e69f38e207ef3d8601df6e563869630bd4425",
+          "blockNumber": 342272240
+        },
+        {
+          "leafIndex": 1,
+          "latencyMs": 3469,
+          "gasUsed": 62030,
+          "effectiveGasPriceWei": "20004000",
+          "txHash": "0xef07af8e8aae79b4652199619e6fea865e352d1dcd5a3eb20883b2f88927bb3f",
+          "blockNumber": 342272252
+        },
+        {
+          "leafIndex": 2,
+          "latencyMs": 2961,
+          "gasUsed": 62018,
+          "effectiveGasPriceWei": "20082000",
+          "txHash": "0x07798a097a7ac94cb2e780911f17e2d2fe296a24ac9b538e5fba295cc054c8ce",
+          "blockNumber": 342272261
+        },
+        {
+          "leafIndex": 3,
+          "latencyMs": 2722,
+          "gasUsed": 62028,
+          "effectiveGasPriceWei": "20000000",
+          "txHash": "0xbb97b3ebf795f0239e22a8e43fdb1ddc22c259875e8ad5c48c0f125f8603c218",
+          "blockNumber": 342272270
+        },
+        {
+          "leafIndex": 4,
+          "latencyMs": 2852,
+          "gasUsed": 62030,
+          "effectiveGasPriceWei": "20002000",
+          "txHash": "0x633807fa33d98804a8fc94f7e931acf7393cc7fb449482551f33b257a13f4fe2",
+          "blockNumber": 342272279
+        },
+        {
+          "leafIndex": 5,
+          "latencyMs": 3185,
+          "gasUsed": 62040,
+          "effectiveGasPriceWei": "20072000",
+          "txHash": "0x0f8fca3332942add28dddf6125cbdc3c70b9e63e7f4a3dbeb6a51bf3516967a9",
+          "blockNumber": 342272290
+        },
+        {
+          "leafIndex": 6,
+          "latencyMs": 2891,
+          "gasUsed": 62038,
+          "effectiveGasPriceWei": "20000000",
+          "txHash": "0xb4380ad6bd0d0afdc27e747db1d5618806c2d2d4adfe99edb7a93ac7102b325b",
+          "blockNumber": 342272298
+        },
+        {
+          "leafIndex": 7,
+          "latencyMs": 2800,
+          "gasUsed": 62028,
+          "effectiveGasPriceWei": "20046000",
+          "txHash": "0x42a6925c8f418b83983c1c2f565a7761a8246d014b8c676aa0045c1e2ba6f457",
+          "blockNumber": 342272307
+        },
+        {
+          "leafIndex": 8,
+          "latencyMs": 3439,
+          "gasUsed": 62060,
+          "effectiveGasPriceWei": "20024000",
+          "txHash": "0x0ea1ba9e8f1bc10d712709f26039570e99b50e5b97907eaaf9a2295f60ec901d",
+          "blockNumber": 342272316
+        },
+        {
+          "leafIndex": 9,
+          "latencyMs": 3137,
+          "gasUsed": 62050,
+          "effectiveGasPriceWei": "20116000",
+          "txHash": "0xdbb1dc06d4a481938214b54e1d1976ec26e51f87281f7b31f43187533cb4cc8f",
+          "blockNumber": 342272325
+        }
+      ]
+    }
+  ]
+}
